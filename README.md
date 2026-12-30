@@ -1,4 +1,4 @@
-﻿<p align="center"><img src="docs/logo.svg" width="96" alt="Chronicle Scope logo"></p>
+<p align="center"><img src="docs/logo.svg" width="96" alt="Chronicle Scope logo"></p>
 
 # Chronicle Scope
 
@@ -51,6 +51,8 @@ Measured on a 10 GB CSV with 40.6 million rows (file already in the OS cache, on
 Sorting a long text column over the whole file is the slow case: 11 to 16 s and several GB of memory.
 
 ## Download and run
+
+Get `Chronicle-Scope.exe` from the [latest release](https://github.com/Estuaryyy/Chronicle-Scope/releases/latest).
 
 Windows 10/11, 64-bit. The app is a single `.exe`; it needs the WebView2 Runtime, which ships with Windows 11 and current Windows 10.
 
