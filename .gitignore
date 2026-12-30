@@ -1,0 +1,18 @@
+# dependencies and build output
+node_modules/
+dist/
+target/
+app/src-tauri/gen/
+
+# test data and local builds
+/data/
+/release/
+
+# app state written next to the exe
+settings.json
+recent.json
+sessions/
+
+*.log
+.DS_Store
+Thumbs.db

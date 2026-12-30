@@ -1,0 +1,24 @@
+[package]
+name = "chronicle-scope"
+version = "0.1.0"
+edition = "2021"
+description = "Chronicle Scope: fast viewer and filter for large CSV files"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+memchr = "2"
+rayon = "1"
+regex = "1"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+strip = true
